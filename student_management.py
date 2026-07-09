@@ -11,19 +11,19 @@ while True:
     if choice == "1":
         name = input("Enter Student Name: ")
         students.append(name)
-        print("✅ Student Added Successfully!")
+        print("Student Added Successfully!")
 
     elif choice == "2":
-        if len(students) == 0:
-            print("No students found.")
-        else:
+        if students:
             print("\nStudent List:")
             for student in students:
                 print("-", student)
+        else:
+            print("No students found.")
 
     elif choice == "3":
         print("Thank You!")
         break
 
     else:
-        print("Invalid Choice.")
+        print("Invalid Choice")
